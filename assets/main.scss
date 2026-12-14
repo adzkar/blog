@@ -1,0 +1,169 @@
+---
+---
+
+:root {
+  color-scheme: light;
+  background: #faf9f6;
+  color: #252422;
+  font: 112.5% / 1.6 system-ui, sans-serif;
+}
+
+.reading-column {
+  width: 70ch;
+  max-width: calc(100% - 2rem);
+  margin: 2rem auto 4rem;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: #174a83;
+  text-underline-offset: 0.16em;
+}
+
+a:visited {
+  color: #663e72;
+}
+
+:focus-visible {
+  outline: 2px solid #994000;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  inset: 0.5rem auto auto 0.5rem;
+  padding: 0.25rem 0.5rem;
+  background: #faf9f6;
+}
+
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.site-header {
+  margin-block-end: 2rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.site-title {
+  margin: 0;
+  font-weight: 650;
+}
+
+.site-description {
+  margin: 0.5rem 0 0;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-block-start: 0.5rem;
+  font-size: 0.9rem;
+}
+
+[aria-current="page"] {
+  font-weight: 650;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+}
+
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.1rem 1rem;
+  padding-block: 0.35rem;
+}
+
+time {
+  color: #57534d;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.article-header {
+  margin-block-end: 1.5rem;
+}
+
+.article-footer {
+  margin-block-start: 2rem;
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
+}
+
+.prose blockquote {
+  margin-inline: 0;
+  border-inline-start: 3px solid #b9b3a8;
+  padding-inline-start: 1rem;
+}
+
+.prose pre,
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.prose pre,
+.prose :not(pre) > code {
+  background: #efede8;
+}
+
+.prose pre {
+  padding: 0.75rem;
+  overflow-wrap: normal;
+}
+
+.prose code {
+  font: 0.875rem / 1.5 ui-monospace, monospace;
+}
+
+.prose table {
+  border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #b9b3a8;
+  overflow-wrap: normal;
+}
+
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cp {
+  color: #535b55;
+}
+
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt {
+  color: #693777;
+}
+
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sb, .highlight .sd, .highlight .sh {
+  color: #285d38;
+}
+
+.highlight .m, .highlight .mb, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo,
+.highlight .na, .highlight .nb, .highlight .nc, .highlight .nf, .highlight .nt {
+  color: #174a83;
+}
