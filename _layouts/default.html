@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body class="reading-column">
+  <a class="skip-link" href="#main-content">Lewati ke isi</a>
+  <header class="site-header">
+    {% if page.url == '/' %}
+      <h1 class="site-title">{{ site.title | escape }}</h1>
+      {% if site.description and site.description != site.title %}
+        <p class="site-description">{{ site.description | escape }}</p>
+      {% endif %}
+    {% else %}
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    {% endif %}
+    <nav aria-label="Navigasi blog">
+      <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Arsip</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      <a href="{{ site.root_url | escape }}">Situs utama</a>
+    </nav>
+  </header>
+  <main id="main-content" tabindex="-1">
+    {{ content }}
+  </main>
+</body>
+</html>

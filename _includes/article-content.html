@@ -1,0 +1,9 @@
+{% assign table_wrapper = '<div class="table-scroll" tabindex="0" role="region" aria-label="Tabel">' %}
+{% assign table_start = table_wrapper | append: '<table>' %}
+{% assign table_start_with_attributes = table_wrapper | append: '<table ' %}
+{{ include.body
+  | replace: '<table>', table_start
+  | replace: '<table ', table_start_with_attributes
+  | replace: '</table>', '</table></div>'
+  | replace: '<pre>', '<pre tabindex="0">'
+  | replace: '<pre class="highlight">', '<pre class="highlight" tabindex="0">' }}

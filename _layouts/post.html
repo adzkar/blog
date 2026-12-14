@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article>
+  <header class="article-header">
+    <h1>{{ page.title | escape }}</h1>
+    {% include post-date.html date=page.date %}
+  </header>
+  <div class="prose">
+    {% include article-content.html body=content %}
+  </div>
+  <footer class="article-footer">
+    <a href="{{ '/archive/' | relative_url }}">Kembali ke arsip</a>
+  </footer>
+</article>
