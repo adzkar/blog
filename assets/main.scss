@@ -3,9 +3,9 @@
 
 :root {
   color-scheme: light;
-  background: #faf9f6;
-  color: #252422;
-  font: 112.5% / 1.6 system-ui, sans-serif;
+  background: #fff;
+  color: #000;
+  font: 100% / 1.5 Verdana, Geneva, sans-serif;
 }
 
 .reading-column {
@@ -33,7 +33,7 @@ a:visited {
   position: absolute;
   inset: 0.5rem auto auto 0.5rem;
   padding: 0.25rem 0.5rem;
-  background: #faf9f6;
+  background: #fff;
 }
 
 .skip-link:not(:focus) {
@@ -45,14 +45,14 @@ a:visited {
 }
 
 h1 {
-  font-size: 1.6rem;
-  font-weight: 650;
+  font-size: 1.3rem;
+  font-weight: normal;
   line-height: 1.25;
 }
 
 .site-title {
   margin: 0;
-  font-weight: 650;
+  font-weight: normal;
 }
 
 .site-description {
@@ -68,7 +68,8 @@ h1 {
 }
 
 [aria-current="page"] {
-  font-weight: 650;
+  font-weight: normal;
+  text-decoration: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -86,18 +87,12 @@ h1 {
 }
 
 .post-list li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.1rem 1rem;
-  padding-block: 0.35rem;
+  padding-block: 0.2rem;
 }
 
 time {
-  color: #57534d;
-  font-size: 0.875rem;
-  font-variant-numeric: tabular-nums;
+  color: #555;
+  font-size: 0.8rem;
   white-space: nowrap;
 }
 

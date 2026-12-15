@@ -1,8 +1,8 @@
 <ul class="post-list" role="list">
   {% for post in site.posts %}
     <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
       {% include post-date.html date=post.date %}
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
     </li>
   {% endfor %}
 </ul>
