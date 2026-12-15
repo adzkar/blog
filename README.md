@@ -1,6 +1,6 @@
-# Sekadar coretan
+# Secarik Celotehan
 
-Coretan dari seorang mahasiswa bajigur
+Celotehan dari seorang mahasiswa bajigur
 
 ## Build and preview
 
@@ -21,8 +21,8 @@ Add a Markdown file named `YYYY-MM-DD-slug.markdown` in `_posts/`. Follow an exi
 Use fenced code blocks with a language for highlighting and descriptive alt text for images. For animated GIFs, a `<picture>` element can serve a still image by default and load the animation only when `prefers-reduced-motion: no-preference` matches. To add a table of contents, put these two lines where it should appear in the Markdown body.
 
 ```markdown
-* TOC
-{:toc}
+- TOC
+  {:toc}
 ```
 
 ## Maintain the theme
