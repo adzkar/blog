@@ -28,7 +28,6 @@ url: "https://adzkar.github.io" # the base hostname & protocol for your site, e.
 root_url: "https://adzkar.github.io/"
 # Match the UTC dates in the published post URLs on every build machine.
 timezone: UTC
-twitter_username: adzkarfauzie
 github_username: adzkar
 
 # Build settings
